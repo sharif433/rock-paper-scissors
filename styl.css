@@ -1,0 +1,69 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(108, 202, 223);
+}
+.container{
+    height: 450px;
+    width: 800px;
+    border: 1px solid black;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 1.3);
+    border-radius: 5px;
+}
+.img{
+    height: 200px;
+    width: 200px;
+    transition: 0.2s;
+    margin-left: 50px;
+    margin-top: 20px;
+    border-radius: 10%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 1.3);
+}
+.rst{
+    height: 30px;
+    width: 70px;
+    margin-left: 220px;
+    margin-top: 5%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 2.2);
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+}
+.choise{
+    height: 85px;
+    width: 85px;
+    font-size: 20px;
+    text-align: center;
+    margin-left: 210px;
+    margin-top: 50px;
+}
+.comchoise{
+    position: absolute;
+    height: 85px;
+    width: 85px;
+    font-size: 20px;
+    text-align: center;
+    top: 55%;
+    left:58%;
+}
+.img:hover{
+    transform: scale(0.90);
+}
+.sharif{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: black;
+    color: aliceblue;
+    height: 60px;
+    width: 280px;
+    font-size: 1.5rem;
+    margin-left: 260px;
+}
+.raza{
+    color: aliceblue;
+    background-color: black;
+    
+}
